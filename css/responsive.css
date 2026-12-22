@@ -1,0 +1,29 @@
+@media(max-width:850px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .hero,.install {
+    grid-template-columns: 1fr;
+  }
+  .logo {
+    max-width: 220px;
+    order: -1;
+  }
+}
+
+@media(max-width:560px) {
+  .grid,.row {
+    grid-template-columns: 1fr;
+  }
+  .row {
+    gap: 4px;
+  }
+  .install {
+    padding: 22px;
+  }
+  .btn:not(.small) {
+    width: 100%;
+    justify-content: center;
+    padding-inline: 12px;
+  }
+}
