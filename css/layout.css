@@ -1,0 +1,42 @@
+.wrap {
+  width: min(1060px,100% - 32px);
+  margin-inline: auto;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+}
+
+.brand {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-weight: 900;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
+
+.brand img,.logo {
+  border-radius: 22%;
+}
+
+section {
+  scroll-margin-top: 16px;
+}
+
+#features,#templates,#download {
+  padding-bottom: 72px;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 2px solid var(--ink);
+  padding: 22px 0 34px;
+  font-size: .85rem;
+}
