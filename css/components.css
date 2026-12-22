@@ -1,0 +1,99 @@
+.droid {
+  width: 1.35em;
+  height: 1.35em;
+  flex: none;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ink);
+  color: var(--green);
+  padding: 7px 13px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: .85rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--green);
+  border: 3px solid var(--ink);
+  border-radius: 8px;
+  padding: 13px 20px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 5px 5px 0 var(--ink);
+  transition: transform .12s,box-shadow .12s;
+}
+
+.btn:hover {
+  transform: translate(2px,2px);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.btn.small {
+  padding: 7px 14px;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin-top: 22px;
+}
+
+.chips li {
+  border: 2px solid var(--ink);
+  border-radius: 99px;
+  padding: 3px 12px;
+  font: 700 .8rem ui-monospace,monospace;
+  background: var(--card);
+}
+
+.card {
+  background: var(--card);
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  padding: 22px;
+  box-shadow: 6px 6px 0 #14201a22;
+}
+
+.card h3 {
+  font-size: 1.3rem;
+}
+
+.card p {
+  color: var(--mu);
+  font-size: .92rem;
+  margin: 8px 0 14px;
+  padding-bottom: 14px;
+  border-bottom: 2px dashed #14201a33;
+}
+
+.card ul {
+  list-style: none;
+  font-size: .92rem;
+}
+
+.card li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 7px;
+}
+
+.card li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .5em;
+  width: 8px;
+  height: 8px;
+  background: var(--green);
+  border: 1.5px solid var(--ink);
+}
