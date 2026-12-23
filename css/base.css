@@ -1,44 +1,55 @@
 :root {
   --bg: #021a20;
-  --panel: #06272d;
-  --line: #11474b;
-  --tx: #8fe9d0;
-  --mu: #5fa9a6;
+  --panel: #062a30;
+  --line: #12484c;
+  --tx: #9aeed6;
+  --mu: #63ada9;
   --mint: #5ff0b0;
   --teal: #19e0d0;
   --cyan: #14b4d0;
-  --grad: linear-gradient(120deg, var(--mint), var(--teal) 55%, var(--cyan));
-  --mono: ui-monospace, "Roboto Mono", Consolas, monospace;
+  --grad: linear-gradient(110deg, var(--mint), var(--teal) 50%, var(--cyan));
 }
+
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
+
 html {
   scroll-behavior: smooth;
 }
+
 body {
   background: var(--bg);
   color: var(--tx);
-  font: 16px/1.55 system-ui, -apple-system, Roboto, sans-serif;
+  font: 16px/1.6 system-ui, -apple-system, Roboto, sans-serif;
+  overflow-x: hidden;
 }
+
 a {
   color: inherit;
 }
+
+h1,
+h2,
+h3 {
+  line-height: 1.15;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
 h1 {
-  font-size: clamp(2rem, 8vw, 3.6rem);
-  line-height: 1.1;
-  letter-spacing: -.03em;
+  font-size: clamp(2.2rem, 8.5vw, 4.4rem);
+  font-weight: 850;
 }
-h1 span {
-  color: var(--teal);
-}
+
 h2 {
-  font-size: 1.7rem;
-  line-height: 1.2;
-  margin-bottom: 20px;
+  font-size: clamp(1.6rem, 5vw, 2.4rem);
+  text-align: center;
+  margin-bottom: 28px;
 }
+
 :focus-visible {
   outline: 2px solid var(--mint);
   outline-offset: 3px;
