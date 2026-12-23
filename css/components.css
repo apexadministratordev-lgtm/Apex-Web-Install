@@ -3,97 +3,77 @@
   height: 1.35em;
   flex: none;
 }
-
 .badge {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: var(--ink);
-  color: var(--green);
-  padding: 7px 13px;
-  border-radius: 6px;
-  font-weight: 700;
-  font-size: .85rem;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  padding: 5px 14px;
+  font: .8rem var(--mono);
+  color: var(--mint);
 }
-
 .btn {
   display: inline-flex;
+  justify-content: center;
   align-items: center;
   gap: 10px;
-  background: var(--green);
-  border: 3px solid var(--ink);
-  border-radius: 8px;
-  padding: 13px 20px;
+  width: min(360px, 100%);
+  padding: 15px 16px;
+  border-radius: 99px;
+  background: var(--grad);
+  color: var(--bg);
   font-weight: 800;
   text-decoration: none;
-  box-shadow: 5px 5px 0 var(--ink);
-  transition: transform .12s,box-shadow .12s;
+  transition: filter .15s;
 }
-
 .btn:hover {
-  transform: translate(2px,2px);
-  box-shadow: 3px 3px 0 var(--ink);
+  filter: brightness(1.1);
 }
-
-.btn.small {
-  padding: 7px 14px;
-  box-shadow: 3px 3px 0 var(--ink);
-}
-
-.chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  list-style: none;
-  margin-top: 22px;
-}
-
-.chips li {
-  border: 2px solid var(--ink);
-  border-radius: 99px;
-  padding: 3px 12px;
-  font: 700 .8rem ui-monospace,monospace;
-  background: var(--card);
-}
-
-.card {
-  background: var(--card);
-  border: 3px solid var(--ink);
-  border-radius: 10px;
-  padding: 22px;
-  box-shadow: 6px 6px 0 #14201a22;
-}
-
-.card h3 {
-  font-size: 1.3rem;
-}
-
-.card p {
+.path {
+  font: .8rem var(--mono);
   color: var(--mu);
-  font-size: .92rem;
-  margin: 8px 0 14px;
-  padding-bottom: 14px;
-  border-bottom: 2px dashed #14201a33;
+  margin-bottom: 4px;
 }
-
-.card ul {
-  list-style: none;
-  font-size: .92rem;
+.window {
+  width: 100%;
+  margin-top: 36px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: left;
+  font: .88rem/1.9 var(--mono);
 }
-
-.card li {
-  position: relative;
-  padding-left: 18px;
-  margin-bottom: 7px;
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  background: var(--bg);
+  border-right: 1px solid var(--line);
+  border-top: 2px solid var(--teal);
 }
-
-.card li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: .5em;
+.tab i {
   width: 8px;
   height: 8px;
-  background: var(--green);
-  border: 1.5px solid var(--ink);
+  border-radius: 2px;
+  background: var(--mint);
+}
+.code {
+  padding: 12px 16px 12px 48px;
+}
+.code li::marker {
+  color: var(--line);
+}
+.code .in {
+  text-indent: 2ch;
+}
+.code b {
+  color: var(--cyan);
+  font-weight: 400;
+}
+.code em {
+  color: var(--mint);
+  font-style: normal;
 }
