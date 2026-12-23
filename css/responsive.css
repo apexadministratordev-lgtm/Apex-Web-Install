@@ -1,13 +1,47 @@
-@media (max-width: 480px) {
-  .topbar nav a:not(:last-child) {
-  display: none;
+@media (max-width: 860px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
 }
-  .tabs button {
-  padding: 9px 8px;
+
+@media (max-width: 600px) {
+  nav {
+    display: none;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .hero .btn,
+  .final .btn {
+    width: 100%;
+    justify-content: center;
+    padding-inline: 14px;
+  }
+
+  .toast {
+    left: 16px;
+  }
 }
-}
+
 @media (prefers-reduced-motion: reduce) {
   html {
-  scroll-behavior: auto;
-}
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
