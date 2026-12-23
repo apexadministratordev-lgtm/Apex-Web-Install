@@ -5,18 +5,32 @@ function el(tag, text, className) {
   return node;
 }
 
-const grid = document.getElementById('feature-grid');
-FEATURES.forEach(({ title, text, items }) => {
-  const card = el('article', '', 'card');
+const explorer = document.getElementById('feature-grid');
+FEATURES.forEach(({ title, text, items }, index) => {
+  const folder = el('details', '', 'folder');
+  folder.open = index === 0;
+  const summary = el('summary');
+  summary.append(el('span', title), el('small', String(items.length)));
   const list = el('ul');
   items.forEach((item) => list.append(el('li', item)));
-  card.append(el('h3', title), el('p', text), list);
-  grid.append(card);
+  folder.append(summary, el('p', text), list);
+  explorer.append(folder);
 });
 
-const table = document.getElementById('template-list');
-TEMPLATES.forEach(({ group, items }) => {
-  const row = el('div', '', 'row');
-  row.append(el('dt', group), el('dd', items));
-  table.append(row);
+const tabs = document.getElementById('template-tabs');
+const tags = document.getElementById('template-list');
+
+function showGroup(index) {
+  [...tabs.children].forEach((tab, i) => tab.setAttribute('aria-selected', i === index));
+  const names = TEMPLATES[index].items.split(/, (?![^(]*\))/);
+  tags.replaceChildren(...names.map((name) => el('li', name)));
+}
+
+TEMPLATES.forEach(({ group }, index) => {
+  const tab = el('button', group);
+  tab.type = 'button';
+  tab.setAttribute('role', 'tab');
+  tab.addEventListener('click', () => showGroup(index));
+  tabs.append(tab);
 });
+showGroup(0);
