@@ -3,9 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f3f1e7">
+<meta name="theme-color" content="#021a20">
 <meta name="description" content="ApexInstall: Apex 1.0.0, a Minecraft Bedrock add-on editor for Android.">
-<meta name="google-site-verification" content="jbfRasq96RpsHkbIDxkioC1cwtg42rAYLGucTnGaHSc">
 <title>ApexInstall · Apex 1.0.0 for Android</title>
 <link rel="icon" href="assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -16,30 +15,53 @@
 <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
-<header class="wrap top"><a class="brand" href="#"><img src="assets/img/icon-96.png" alt="" width="36" height="36">ApexInstall</a><a class="btn small" href="#download">Download</a></header>
-<main>
-<section class="wrap hero">
-  <div>
-    <p class="badge"><img class="droid" src="assets/img/android-green.svg" alt=""><span>Android only · mobile</span></p>
-    <h1>Make Bedrock add-ons <mark>on your phone.</mark></h1>
-    <p class="lead">Apex is a Minecraft Bedrock add-on IDE: projects, code, textures and export in one app.</p>
-    <a class="btn" href="https://github.com" download="ApexInstall.apk"><img class="droid" src="assets/img/android-dark.svg" alt="">Download ApexInstall.apk</a>
-    <ul class="chips"><li>Version 1.0.0</li><li>Android 7.0+</li><li>28.2 MB</li></ul>
+<header class="topbar">
+  <a class="brand" href="#"><img src="assets/img/icon-96.png" alt="" width="28" height="28">ApexInstall</a>
+  <nav><a href="#features">features</a><a href="#templates">templates</a><a href="#download">install</a></nav>
+</header>
+<main class="wrap">
+<section class="hero">
+  <img class="logo" src="assets/img/icon-512.png" alt="Apex app icon" width="132" height="132">
+  <p class="badge"><img class="droid" src="assets/img/android-green.svg" alt="">Android only · mobile</p>
+  <h1>Your add-on studio,<br><span>in your pocket.</span></h1>
+  <p class="lead">Apex is a Minecraft Bedrock add-on IDE: projects, code, textures and export in one app.</p>
+  <a class="btn" href="https://github.com/apexadministratordev-lgtm/Apex-Web-Install/releases/download/V1.0.0/ApexInstall.apk"><img class="droid" src="assets/img/android-dark.svg" alt="">Download ApexInstall.apk</a>
+  <div class="window">
+    <div class="tab"><i></i>release.json</div>
+    <ol class="code">
+      <li>{</li>
+      <li class="in"><b>"version"</b>: <em>"1.0.0"</em>,</li>
+      <li class="in"><b>"requires"</b>: <em>"Android 7.0+"</em>,</li>
+      <li class="in"><b>"size"</b>: <em>"28.2 MB"</em>,</li>
+      <li class="in"><b>"file"</b>: <em>"ApexInstall.apk"</em></li>
+      <li>}</li>
+    </ol>
   </div>
-  <img class="logo" src="assets/img/icon-512.png" alt="Apex app icon" width="320" height="320">
 </section>
-<section class="wrap" id="features"><h2>Everything inside the app</h2><div class="grid" id="feature-grid"></div></section>
-<section class="wrap" id="templates"><h2>62 file templates</h2><dl id="template-list"></dl></section>
-<section class="wrap" id="download">
-  <div class="install">
-    <div><p class="badge"><img class="droid" src="assets/img/android-green.svg" alt=""><span>Android 7.0 or newer</span></p><h2>ApexInstall 1.0.0</h2>
-    <ol><li>Download the APK on your Android phone.</li><li>Open it and allow installs from your browser if Android asks.</li><li>Tap Install. The app appears as <b>Apex</b>.</li></ol></div>
-    <div><a class="btn" href="https://github.com" download="ApexInstall.apk"><img class="droid" src="assets/img/android-dark.svg" alt="">ApexInstall.apk · 28.2 MB</a>
-    <details><summary>Verify the file (SHA-256)</summary><code>b685c1c25889e4fa1a179dca74554b75c4fcaab8a5b8de9fe849128753a93cea</code></details></div>
-  </div>
+<section id="features">
+  <p class="path">apex / features</p>
+  <h2>What's inside</h2>
+  <div class="explorer" id="feature-grid"></div>
+</section>
+<section id="templates">
+  <p class="path">apex / templates</p>
+  <h2>62 file templates</h2>
+  <div class="tabs" id="template-tabs" role="tablist"></div>
+  <ul class="tags" id="template-list" role="tabpanel"></ul>
+</section>
+<section id="download">
+  <p class="path">apex / install</p>
+  <h2>Install in 3 steps</h2>
+  <ol class="steps">
+    <li>Download the APK on your Android phone.</li>
+    <li>Open it and allow installs from your browser if Android asks.</li>
+    <li><span>Tap Install. The app appears as <b>Apex</b>.</span></li>
+  </ol>
+  <a class="btn" href="https://github.com/apexadministratordev-lgtm/Apex-Web-Install/releases/download/V1.0.0/ApexInstall.apk"><img class="droid" src="assets/img/android-dark.svg" alt="">ApexInstall.apk · 28.2 MB</a>
+  <details class="hash"><summary>Verify the file (SHA-256)</summary><code>b685c1c25889e4fa1a179dca74554b75c4fcaab8a5b8de9fe849128753a93cea</code></details>
 </section>
 </main>
-<footer class="wrap"><span>Apex 1.0.0 · Not affiliated with Mojang or Microsoft. Android is a trademark of Google LLC.</span><a href="https://discord.gg" target="_blank" rel="noopener">Discord ↗</a></footer>
+<footer class="status"><span>Apex 1.0.0</span><a href="https://discord.gg/SW6bXDYNY" target="_blank" rel="noopener">Discord ↗</a><small>Not affiliated with Mojang or Microsoft. Android is a trademark of Google LLC.</small></footer>
 <script src="js/features.js"></script>
 <script src="js/templates.js"></script>
 <script src="js/main.js"></script>
